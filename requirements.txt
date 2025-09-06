@@ -1,6 +1,10 @@
 streamlit
-Wikipedia
-speechrecognition
-googlesearch-python
+wikipedia
+google-search-results
+SpeechRecognition
+streamlit-webrtc
+av
+numpy
 requests
 beautifulsoup4
+
